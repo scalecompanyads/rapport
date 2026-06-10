@@ -193,7 +193,7 @@
 
     .hero-media img {
       object-fit: cover;
-      object-position: center top;
+      object-position: 75% top;
     }
 
     .hero::before {
@@ -205,7 +205,7 @@
       height: clamp(200px, 40svh, 350px);
       z-index: 1;
       background:
-        linear-gradient(0deg, var(--coal) 0%, rgba(26, 35, 126, 0) 35%);
+        linear-gradient(0deg, var(--coal) 0%, rgba(26, 35, 126, 0) 20%);
     }
 
     .hero-inner {
@@ -214,7 +214,7 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      padding: clamp(260px, 50svh, 400px) 0 calc(88px + env(safe-area-inset-bottom, 0px));
+      padding: clamp(160px, 32svh, 240px) 0 calc(88px + env(safe-area-inset-bottom, 0px));
     }
 
     .hero-copy {
